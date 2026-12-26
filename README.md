@@ -1,5 +1,12 @@
 <div align="center">
 
+<a href="./README.md"><img alt="English (current)" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-Current-26A5E4?style=for-the-badge" /></a>
+<a href="./README.fa.md"><img alt="فارسی" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-View-6e7781?style=for-the-badge" /></a>
+
+</div>
+
+<div align="center">
+
 <img src="assets/banner.jpg" alt="Folio PDF Bot banner" width="640" />
 
 <br/>
@@ -160,33 +167,6 @@ flowchart LR
 ## About the Author
 
 Built and maintained by **Fateme Hamdavi**, Computer Science student at Malayer University · GitHub: [@FatemeHamdavi2001](https://github.com/FatemeHamdavi2001)
-
----
-
-<div dir="rtl">
-
-## نسخه فارسی
-
-**فولیو (Folio)** یک دستیار همه‌کاره تلگرامی برای PDF، اسکن، تبدیل فرمت و کارهای هوش مصنوعی است که با زبان **Go** نوشته شده و برای پردازش سریع و همزمان طراحی شده است. از تبدیل عکس‌های گوشی به PDF تمیز تا تبدیل صوت به متن، خلاصه‌نویسی و ترجمه، همه‌ی ابزارهای یک جعبه‌ابزار کامل اسناد را داخل یک چت تلگرام جمع کرده است.
-
-### امکانات اصلی
-
-- **PDF و اسکن:** اطلاعات و تغییر نام، ادغام، تقسیم و استخراج صفحات، حذف صفحات، مرتب‌سازی و معکوس کردن ترتیب، چرخش، فشرده‌سازی، واترمارک و شماره صفحه، مهر و امضای تصویری، کاورهای هم‌ابعاد با صفحه اول، رمزگذاری و باز کردن قفل، اسکن عکس به PDF با فیلترهای مختلف، تعمیر و بهینه‌سازی، و فوتر کلیک‌خور `t.me/FolioPDF_bot` پایین صفحات که برای کاربران VIP حذف می‌شود.
-- **تبدیل فرمت‌ها:** تبدیل آفیس (Word، PowerPoint، Excel) به PDF، PDF به Word (ویژه VIP)، PDF به تصویر، استخراج عکس‌ها در فایل ZIP، و تبدیل HTML یا لینک به PDF.
-- **ابزارهای حرفه‌ای:** برش حاشیه، OCR فارسی و انگلیسی (ویژه VIP)، آرشیو PDF/A (ویژه VIP)، مقایسه دو PDF (ویژه VIP)، و سیاه‌کردن بخش‌های محرمانه (ویژه VIP).
-- **صوت و هوش مصنوعی:** تبدیل صوت و ویدیو به متن با تحویل خودکار فایل `.txt` با کدگذاری UTF-8 و BOM، خلاصه‌نویسی هوشمند و ترجمه هوشمند از متن، فایل `.txt`، PDF یا Word (`.docx`)، زبان قابل تنظیم برای صوت، و چرخش خودکار چند کلید به همراه سوئیچ بی‌صدا هنگام خطای HTTP `429` بین Gemini، OpenRouter و Cloudflare Workers AI (مدل‌های Whisper و Llama).
-- **پنل ادمین و درآمد:** پنل `/admin` مبتنی بر SQLite با ادمین‌های پویا، VIP زمان‌دار، بررسی عضویت اجباری کانال، سهمیه روزانه، Feature Flag ها با سه حالت «فعال / به‌زودی / غیرفعال»، پیام همگانی، جست‌وجوی کاربر با `@username` یا فوروارد، خروجی CSV، بکاپ SQLite و داشبورد روزانه مصرف هوش مصنوعی (به وقت UTC) همراه با هشدار ۸۰٪ و خطاهای `429`؛ کدهای فعال‌سازی VIP و سیستم پاداش دعوت (۳ دعوت موفق = ۳ روز VIP).
-
-### تکنولوژی‌ها
-
-Go (`telebot.v3`، `pdfcpu`) · SQLite (`modernc.org/sqlite`) · Pure-Go `.docx` parser · Docker · LibreOffice · Poppler · Ghostscript · Tesseract OCR (فارسی و انگلیسی) · FFmpeg · Gemini API · OpenRouter · Cloudflare Workers AI · Railway
-
-### لینک‌ها
-
-- **ربات تلگرام:** [@FolioPDF_bot](https://t.me/FolioPDF_bot)
-- **کانال رسمی اطلاع‌رسانی:** [@FolioPDF](https://t.me/FolioPDF)
-
-</div>
 
 ---
 
