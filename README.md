@@ -17,11 +17,14 @@
 
 **Scan · Edit · Protect · AI**
 
-An all-in-one Telegram PDF, scanning, format conversion, and AI document assistant built with Go.
+**Persian Telegram PDF Bot** for PDF editing, scanning, format conversion, OCR, and AI document tools, built with Go.
 
 <p>
   <img alt="Go" src="https://img.shields.io/badge/Go-1.21%2B-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img alt="Telegram Bot" src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img alt="Persian RTL" src="https://img.shields.io/badge/Persian-RTL-7B4AE2?style=for-the-badge" />
+  <img alt="WeasyPrint 65.1" src="https://img.shields.io/badge/WeasyPrint-65.1-FF6B6B?style=for-the-badge" />
+  <img alt="OCR Tesseract" src="https://img.shields.io/badge/OCR-Tesseract%20fas%20%2B%20eng-4B8BBE?style=for-the-badge" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-Embedded-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img alt="Private Source" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
@@ -38,18 +41,57 @@ An all-in-one Telegram PDF, scanning, format conversion, and AI document assista
 
 ---
 
-## Try It Live
+## Direct Telegram Links
 
 | | |
 |---|---|
-| **Telegram Bot** | [@FolioPDF_bot](https://t.me/FolioPDF_bot) |
-| **Official News Channel** | [@FolioPDF](https://t.me/FolioPDF) |
+| **Telegram Bot** | [https://t.me/FolioPDF_bot](https://t.me/FolioPDF_bot) |
+| **Official News Channel** | [https://t.me/FolioPDF](https://t.me/FolioPDF) |
+
+Open [@FolioPDF_bot](https://t.me/FolioPDF_bot) in Telegram and send `/start` to get the main menu in seconds.
 
 ---
 
-## What is Folio?
+## What is Folio? (Persian Telegram PDF Bot)
 
-**Folio** is an all-in-one Telegram assistant for PDF editing, document scanning, format conversion, and AI-powered document workflows. It is engineered in Go for fast concurrent handling, so multiple users can scan, merge, convert, and process files at the same time without waiting in line. From turning phone photos into clean PDFs to voice transcription, translation, and summarization, Folio brings a complete document toolbox into a single Telegram chat.
+**Folio** is an all-in-one **Persian Telegram PDF bot** for PDF editing, document scanning, format conversion, OCR, and AI-powered document workflows. It is engineered in Go for fast concurrent handling, so multiple users can scan, merge, convert, and process files at the same time without waiting in line.
+
+From turning phone photos into clean PDFs and converting an **HTML slide deck to a 16:9 landscape PDF** to creating **PDF to Word with Persian RTL/bidi** layout, voice transcription, translation, and summarization, Folio brings a complete document toolbox into a single Telegram chat. The interface speaks Persian and English, with Persian typography out of the box.
+
+### Built for Persian documents and students
+
+- **Persian first:** Vazirmatn typography, right-to-left layout support, and smart Persian RTL/bidi cleanup in Word exports.
+- **Presentation ready:** automatic **16:9 landscape multi-slide mode** for HTML slide decks, one slide per page, beside a clean **A4 portrait article mode** for regular pages.
+- **Exam-night toolkit:** scan notes, merge and split chapters, compress files for Telegram, add covers, watermarks, and page numbers, then transcribe voice notes to text and summarize or translate your PDFs.
+- **Free everyday tools:** 19 daily tools are free. Five Pro tools (OCR, PDF to Word, PDF/A, Compare, Redact) are part of VIP, and you can earn free VIP days through referrals.
+
+---
+
+## Latest Engine Upgrades
+
+### HTML Slide Deck to 16:9 PDF (WeasyPrint)
+
+Folio's HTML to PDF converter now runs on **WeasyPrint 65.1** with the **Vazirmatn** Persian font stack, replacing weak browser-less rendering with true paged CSS output.
+
+- **Smart slide-deck detection:** any HTML presentation with at least two slides (class-based decks or Reveal.js structure) is detected automatically and printed as one **16:9 landscape page per slide** (1280 x 720 equivalent).
+- **Every slide included:** inactive and hidden slides are shown in print, and JavaScript navigation controls are removed automatically.
+- **A4 portrait article mode:** regular HTML pages and long articles keep a clean, readable A4 portrait layout with lowest-priority print defaults, so the page's own CSS always wins.
+- **Safe and resilient:** HTML and CSS are sanitized (no local file reads, no SSRF fetches, safe data URI media only), with LibreOffice and wkhtmltopdf fallbacks if WeasyPrint is unavailable.
+
+### PDF to Word with Persian RTL/bidi
+
+The Pro **PDF to Word** tool produces editable Word documents from PDFs (VIP), and the latest engine update adds smart Persian post-processing (rolling out in the current update):
+
+- **Clean Unicode:** Arabic presentation forms are normalized back to standard Unicode letters, including Arabic kaf and yeh variants.
+- **True right-to-left layout:** Persian paragraphs are marked bidi and right-aligned, Persian runs get RTL direction with the Vazirmatn complex-script font, and Persian tables are marked right-to-left.
+- **English untouched:** Latin and LTR content stays exactly as it was. Post-processing is fail-open and atomic, so the original Word output is never corrupted.
+
+### Direct Support, Referral Leaderboard & Forwardable Banner
+
+- **Direct Support:** choose `💬 پیام به ادمین` in the main menu to send a text, photo, or file straight to the admin team, with a direct reply thread and a support inbox in the admin panel.
+- **Referral Leaderboard:** the public `/top` command shows the top inviters and your own rank and qualified invite count, with privacy-safe display names.
+- **Free VIP Rewards:** every 3 qualified referrals give 3 days of VIP (or 10 referrals for a full month), with warm VIP activation notifications.
+- **Forwardable Referral Banner:** a one-tap shareable banner makes inviting friends even easier.
 
 ---
 
@@ -79,10 +121,11 @@ An all-in-one Telegram PDF, scanning, format conversion, and AI document assista
 | Feature | Details |
 |---|---|
 | **Office to PDF** | Word, PowerPoint, Excel, ODT/ODP/ODS, RTF, and TXT to PDF via headless LibreOffice |
-| **PDF to Word** | Editable Word documents from PDFs (VIP) |
+| **PDF to Word** | Editable Word documents from PDFs (VIP), with smart Persian RTL/bidi post-processing (rolling out) |
 | **PDF to Images** | Every page rendered to PNG and delivered in a ZIP |
 | **Extract Images to ZIP** | Pull out all embedded images from a PDF in one archive |
-| **HTML / URL to PDF** | Convert an HTML file or a public web page to PDF, with full SSRF protection |
+| **HTML / URL to PDF** | Convert an HTML file or a public web page to PDF with WeasyPrint 65.1 and Vazirmatn in A4 portrait article mode, with full SSRF protection |
+| **HTML Slide Deck to 16:9 PDF** | Automatic multi-slide presentation mode: one full-bleed 16:9 landscape page per slide, inactive slides included, controls removed |
 
 ### Pro Tools
 
@@ -108,10 +151,12 @@ An all-in-one Telegram PDF, scanning, format conversion, and AI document assista
 
 | Feature | Details |
 |---|---|
-| **SQLite-Backed `/admin` Panel** | Dynamic admins, VIP with timed expiration, force-join channel check, daily quota, feature flags with Live / Coming Soon / Disabled states, broadcast, user lookup by `@username` or forwarded message, CSV export, and SQLite backup |
-| **Daily UTC AI Usage Dashboard** | Tracks daily AI usage with 80% threshold and `429` alerts |
-| **VIP Activation Codes** | Redeemable codes to activate VIP access |
-| **Referral Rewards** | 3 qualified invites reward the user with 3 days of VIP |
+| **SQLite-Backed `/admin` Panel** | Dynamic admins, VIP with timed expiration, VIP users list, force-join channel check, daily quota, feature flags with Live / Coming Soon / Disabled states, broadcast, user lookup by `@username` or forwarded message, CSV export, and SQLite backup |
+| **AI Usage & Token Dashboard** | Today, last 7 days, and all-time tabs with real token counts where the provider reports them, honest estimates otherwise, plus 80% threshold and `429` alerts |
+| **Direct Support Inbox** | User messages to admins (`💬 پیام به ادمین`) with text, photo, and file support, direct admin reply, and a support inbox in the panel |
+| **VIP Activation Codes** | Redeemable codes to activate VIP access with warm activation notifications |
+| **Referral Rewards & Leaderboard** | 3 qualified invites reward the user with 3 days of VIP (10 invites for a month), public `/top` leaderboard, and a forwardable referral banner |
+| **Tool Usage Analytics** | Admin insights into which tools users use most |
 
 ---
 
@@ -122,14 +167,14 @@ flowchart LR
     U["Telegram User"] --> TG["Telegram Bot API"]
     TG --> B["Folio Bot<br/>Go + telebot.v3"]
     B --> PDF["PDF & Scanning Engine<br/>pdfcpu, Poppler, Ghostscript"]
-    B --> OFF["Office & OCR Tools<br/>LibreOffice, Tesseract, FFmpeg"]
+    B --> OFF["Office, OCR & HTML Tools<br/>LibreOffice, Tesseract, FFmpeg, WeasyPrint"]
     B --> AI["AI & Voice Suite<br/>Multi-provider fallback chain"]
     B --> DB[("SQLite<br/>users, settings, quotas")]
-    B --> ADM["Admin Panel<br/>feature flags, stats, broadcasts"]
+    B --> ADM["Admin Panel<br/>feature flags, support inbox, stats"]
     AI --> G["Gemini API"]
     AI --> OR["OpenRouter"]
     AI --> CF["Cloudflare Workers AI<br/>Whisper + Llama"]
-    PDF --> OUT["Finished PDF / ZIP / TXT"]
+    PDF --> OUT["Finished PDF / DOCX / ZIP / TXT"]
     OFF --> OUT
     AI --> OUT
     OUT --> TG
@@ -143,7 +188,9 @@ flowchart LR
 |---|---|
 | **Language** | Go (`telebot.v3`, `pdfcpu`) |
 | **Database** | SQLite (`modernc.org/sqlite`, pure Go) |
-| **Document Parsing** | Pure-Go `.docx` parser |
+| **Document Parsing** | Pure-Go `.docx` parser and persistent DOCX XML post-processing |
+| **HTML to PDF** | WeasyPrint 65.1 (Pango + HarfBuzz) with LibreOffice and wkhtmltopdf fallbacks |
+| **Persian Typography** | Vazirmatn font stack (Regular, Medium, Bold) |
 | **Containerization** | Docker |
 | **Office Conversion** | LibreOffice (headless) |
 | **PDF Rendering & Text** | Poppler |
@@ -157,10 +204,44 @@ flowchart LR
 
 ## Roadmap (Coming Soon)
 
-- **Student Handout Maker**: 2 or 4 pages per sheet with an automatic cover page
-- **CamScanner-Style Scan Filters**: magic, black & white, and sharpen enhancements
-- **Chat with PDF**: ask questions about the content of a document
-- **Flashcards Generator**: study cards built from notes and PDFs
+- **Student Handout Maker:** 2 or 4 pages per A4 sheet with an automatic student cover page
+- **CamScanner-Style Scan Filters:** auto-deskew, shadow removal, magic color, black and white, and sharpen enhancements
+- **Chat with PDF:** ask questions about the content of a document
+- **Exam Flashcards:** study cards generated from notes and PDFs
+- **PDF to Voice:** turn notes and books into natural Persian audio
+- **Plain Text to PDF:** a clean Persian-typography PDF from a simple text message
+- **Ready-Made Templates:** resume, university project cover, and common form templates
+- **Practice Quiz from Notes:** auto-generated multiple-choice and short-answer questions
+- **Exam-Night Summary:** key definitions, formulas, and notes on a single page
+- **Slides to Handout:** a readable, printable handout from PowerPoint slides
+
+---
+
+## FAQ
+
+### What is the best Persian Telegram PDF bot?
+
+[Folio (@FolioPDF_bot)](https://t.me/FolioPDF_bot) is a Persian Telegram PDF bot with free everyday tools for editing, scanning, merging, compressing, and converting PDFs, plus Persian typography, right-to-left Word export, OCR, and AI study tools. It runs fast concurrent processing in Go and opens directly in Telegram with no installation.
+
+### How do I convert an HTML slide deck to a 16:9 PDF in Telegram?
+
+Send the HTML file (or a public link) to [@FolioPDF_bot](https://t.me/FolioPDF_bot) and choose `HTML / URL to PDF`. Folio detects when the page contains two or more slides (class-based decks or Reveal.js) and renders each slide as its own **16:9 landscape page** using WeasyPrint 65.1 and the Vazirmatn font. Regular articles stay in clean A4 portrait mode.
+
+### How do I convert a Persian PDF to an editable Word document with RTL layout?
+
+Use the `PDF to Word` tool (VIP). The latest **PDF to Word with Persian RTL/bidi** post-processing converts Arabic presentation forms to standard Unicode, marks Persian paragraphs as bidi and right-to-left, applies RTL runs with the Vazirmatn font, makes Persian tables right-to-left, and leaves English content untouched (rolling out in the current update).
+
+### Is there free OCR for Persian and English?
+
+Folio includes Persian and English OCR powered by Tesseract (`fas` + `eng`) that produces searchable PDFs and extracted text. OCR is one of the five Pro (VIP) tools; you can unlock VIP for free by inviting 3 qualified friends (3 days of VIP) or by redeeming a VIP code.
+
+### How do I merge, split, or compress PDFs on Telegram for free?
+
+Folio's everyday tools are free: merge PDFs, split or extract pages, delete, reorder, rotate, compress, add watermarks and page numbers, sign with an image stamp, protect or unlock, scan photos to PDF, and repair damaged files. There is a fair daily quota for free users, while VIP removes the daily quota and the small footer on output pages.
+
+### What is Folio's exam-night student toolkit?
+
+Folio is made for students rushing an exam: scan handwritten or printed notes into clean PDFs, merge lecture files, split and extract chapters, compress files for Telegram sharing, add a cover and page numbers, convert Office and HTML slides to PDF, transcribe voice notes to text, summarize long PDFs, and translate study material. Student tools on the roadmap include a handout maker, exam flashcards, PDF to voice, practice quizzes, and an exam-night summary.
 
 ---
 
