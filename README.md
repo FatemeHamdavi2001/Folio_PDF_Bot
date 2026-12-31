@@ -103,7 +103,7 @@ Every route to VIP now sends a warm, tailored activation message the moment it s
 - Earning a referral reward
 - An admin grant or extension from the panel
 
-### 11 Upcoming Student Features (including Image Translation)
+### 12 Upcoming Student Features (including Image Translation)
 
 The "Coming Soon" area in both the bot and the Mini App previews the next wave of student-focused tools, ready to be switched on one by one:
 
@@ -267,7 +267,7 @@ flowchart LR
 | **OCR** | Tesseract OCR (`fas` / `eng`) |
 | **Media Processing** | FFmpeg |
 | **AI Providers** | Gemini API, OpenRouter, Cloudflare Workers AI (Whisper + Llama) |
-| **Bot Deployment** | Railway |
+| **Bot Deployment** | Her own server |
 
 ---
 
