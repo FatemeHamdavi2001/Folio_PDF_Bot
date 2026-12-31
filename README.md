@@ -118,6 +118,7 @@ The "Coming Soon" area in both the bot and the Mini App previews the next wave o
 9. **Exam-Night Summary:** key definitions, formulas, and notes on a single page
 10. **Slides to Handout:** a readable, printable handout from PowerPoint slides
 11. **Image Translation (ترجمه از روی عکس):** send a photo of notes, a book page, or an exercise and get the text translated into Persian or English on the spot
+12. **Text to Excel Table (متن به جدول اکسل):** turn text into a structured Excel table.
 
 ### HTML Slide Deck to 16:9 PDF (WeasyPrint 65.1)
 
@@ -284,6 +285,7 @@ flowchart LR
 - **Exam-Night Summary:** key definitions, formulas, and notes on a single page
 - **Slides to Handout:** a readable, printable handout from PowerPoint slides
 - **Image Translation (ترجمه از روی عکس):** translate the text in a photo of notes, a book page, or an exercise into Persian or English
+- **Text to Excel Table (متن به جدول اکسل):** turn text into a structured Excel table.
 
 ---
 
